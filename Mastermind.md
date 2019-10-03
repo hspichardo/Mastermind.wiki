@@ -22,5 +22,5 @@ Este diseño aún no esta optimizado de tal manera de que si se pide otro tipo d
 ## Versión 4
 En la cuarta iteración se rediseño el proyecto usando el Modelo - Vista - Controlador permitiendo obtener un diseño fluido, flexible, fuerte y reusable.
 
-![](https://github.com/hspichardo/Mastermind/blob/master/3iteraccion.png)
+![](https://github.com/hspichardo/Mastermind/blob/master/4iteraccion.png)
  
