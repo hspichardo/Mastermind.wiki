@@ -9,3 +9,12 @@ En la primera iteración se realizo el diseño utilizando 3 clases con dependenc
 En la segunda iteración se realizó un diseño agregando una clase color y quitando codigo basura, pero igualmente no se obtiene un buen diseño:
 
 ![](https://github.com/hspichardo/Mastermind/blob/master/2iteraccion.png)
+
+## Versión 3
+
+En la segunda iteración se realizo un diseño mejorado tomando el diseño Modelo - Vista el cuál queda de la siguiente manera:
+
+![](https://github.com/hspichardo/Mastermind/blob/master/3iteraccion.png)
+
+Este diseño aún no esta optimizado de tal manera de que si se pide otro tipo de requerimiento no se realice muchos cambios al código.
+ 
