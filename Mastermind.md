@@ -12,9 +12,15 @@ En la segunda iteración se realizó un diseño agregando una clase color y quit
 
 ## Versión 3
 
-En la segunda iteración se realizo un diseño mejorado tomando el diseño Modelo - Vista el cuál queda de la siguiente manera:
+En la tercera iteración se realizo un diseño mejorado tomando el diseño Modelo - Vista el cuál queda de la siguiente manera:
 
 ![](https://github.com/hspichardo/Mastermind/blob/master/3iteraccion.png)
 
 Este diseño aún no esta optimizado de tal manera de que si se pide otro tipo de requerimiento no se realice muchos cambios al código.
+
+
+## Versión 4
+En la cuarta iteración se rediseño el proyecto usando el Modelo - Vista - Controlador permitiendo obtener un diseño fluido, flexible, fuerte y reusable.
+
+![](https://github.com/hspichardo/Mastermind/blob/master/3iteraccion.png)
  
